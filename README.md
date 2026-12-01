@@ -1,8 +1,8 @@
-# Robotics Technology 🤖
+# Robotics Technology
 
 A multi-page, responsive website about robotics — its advantages, real-world uses, types of robots, and history. Built with plain HTML, CSS, and JavaScript.
 
-**🔗 Live site:** https://iyaash-ahmed.github.io/robotics-website/
+**Live site:** https://iyaash-ahmed.github.io/robotics-website/
 
 ## About
 
